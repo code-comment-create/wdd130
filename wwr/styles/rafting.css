@@ -142,7 +142,7 @@ header {
 }
 
 .adventureawaits h2 {
-    grid-column: 3;
+    grid-column: 1 / -1;
     grid-row: 1;
 }
 
