@@ -81,9 +81,15 @@ h1 {
     padding: 5px;
 }
 
+footer {
+    display: flex;
+    justify-content: end;
+}
+
 .socialmedia img {
-    width: 5%;
+    width: 50px;
     height: auto;
+    padding: 10px;
 }
 
 header {
@@ -106,15 +112,28 @@ header {
 }
 */
 
+.adventureawaitsimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .adventureawaitsimg section {
     display: grid;
     padding: 1rem;
     gap: 1rem;
-    min-width: 1000px;
 }
 
-.adventureawaitsimg {
-    display: flex;
+.adventureawaitsimg figure {
+    padding: 1rem;
+}
+
+.adventureawaitsimg img {
+    max-width: 150px;
+}
+
+.adventureawaitsimg figcaption {
+    text-align: center;
 }
 
 nav {
@@ -129,7 +148,6 @@ header li {
     /*    flex: 1 1 auto;*/
     place-items: center;
     border: 1px solid black;
-    /*    justify-content: space-around; */
     /* flex: 1 100%; */
     min-width: 120px;
 }
@@ -157,3 +175,16 @@ nav a {
     text-align: center;
 }
 */
+
+.history {
+    display: flex;
+    align-items: center;
+}
+
+.history img {
+    max-width: 250px;
+}
+
+.history p {
+    max-width: 300px;
+}
