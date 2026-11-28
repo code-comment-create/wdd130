@@ -112,27 +112,27 @@ header {
 }
 */
 
-.adventureawaitsimg {
+.adventureawaits {
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.adventureawaitsimg section {
+.adventureawaits section {
     display: grid;
     padding: 1rem;
     gap: 1rem;
 }
 
-.adventureawaitsimg figure {
+.adventureawaits figure {
     padding: 1rem;
 }
 
-.adventureawaitsimg img {
+.adventureawaits img {
     max-width: 150px;
 }
 
-.adventureawaitsimg figcaption {
+.adventureawaits figcaption {
     text-align: center;
 }
 
