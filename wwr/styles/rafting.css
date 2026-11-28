@@ -93,6 +93,16 @@ header {
     align-items: center;
 }
 
+.adventureawaits section {
+    display: grid;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.adventureawaits {
+    display: flex;
+}
+
 nav {
     display: flex;
 }
