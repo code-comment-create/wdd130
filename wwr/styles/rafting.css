@@ -95,7 +95,6 @@ footer {
 header {
     display: flex;
     flex-direction: row;
-    /*    justify-content: center;*/
     justify-content: space-around;
     align-items: center;
 }
@@ -183,7 +182,7 @@ nav {
     display: flex;
 }
 
-header li {
+header div {
     display: grid;
     padding: 1rem;
     gap: 1rem;
