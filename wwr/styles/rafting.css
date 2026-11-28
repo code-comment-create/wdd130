@@ -29,6 +29,7 @@ h1,
 h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
+    text-align: center;
 }
 
 nav,
@@ -93,6 +94,7 @@ header {
     align-items: center;
 }
 
+/*
 .adventureawaits section {
     display: grid;
     padding: 1rem;
@@ -100,6 +102,18 @@ header {
 }
 
 .adventureawaits {
+    display: flex;
+}
+*/
+
+.adventureawaitsimg section {
+    display: grid;
+    padding: 1rem;
+    gap: 1rem;
+    min-width: 1000px;
+}
+
+.adventureawaitsimg {
     display: flex;
 }
 
@@ -115,6 +129,9 @@ header li {
     /*    flex: 1 1 auto;*/
     place-items: center;
     border: 1px solid black;
+    /*    justify-content: space-around; */
+    /* flex: 1 100%; */
+    min-width: 120px;
 }
 
 /*
