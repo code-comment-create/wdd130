@@ -54,7 +54,7 @@ article {
     height: auto;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -175,6 +175,41 @@ header {
 }
 
 .adventureawaits figcaption {
+    text-align: center;
+}
+
+.employeeinfo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    align-items: center;
+}
+
+.employeeinfo h2 {
+    grid-column: 1 / -1;
+    grid-row: 1;
+}
+
+.employee1 {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.employee2 {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.employee3 {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.employeeinfo img {
+    max-width: 250px;
+}
+
+.employeeinfo figcaption {
     text-align: center;
 }
 
