@@ -178,6 +178,10 @@ header {
     text-align: center;
 }
 
+.companyinfo p {
+    text-align: center
+}
+
 .employeeinfo {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
