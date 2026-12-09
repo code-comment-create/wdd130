@@ -301,6 +301,11 @@ header div {
     min-width: 120px;
 }
 
+td,
+th {
+    padding: 10px;
+}
+
 /*
 header {
     display: flex;
